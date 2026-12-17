@@ -11,7 +11,7 @@ Origin:
 
 Status:
 
-- version 9d457f938459a20820b0a34582c40edc42e3a184
+- version dc19a2fbf6a33d98f0bb96ae55bbe485be71065d
 
 Purpose:
 
@@ -31,7 +31,7 @@ URL:
 
 Commit:
 
-- 9d457f938459a20820b0a34582c40edc42e3a184
+- dc19a2fbf6a33d98f0bb96ae55bbe485be71065d
 
 Maintained-by:
 
@@ -49,6 +49,7 @@ License Link:
 Patch List:
 
 - Add SF32LB52x LL headers under `ll/sf32lb52x`.
+- Add SF32LB57x LL headers under `ll/sf32lb57x`.
 
 ## Updating
 
